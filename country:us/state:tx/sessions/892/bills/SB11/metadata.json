@@ -1029,7 +1029,23 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HB 10",
+      "legislative_session": "892",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HB 236",
+      "legislative_session": "892",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HB 252",
+      "legislative_session": "892",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced",

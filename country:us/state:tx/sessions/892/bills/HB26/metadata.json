@@ -839,7 +839,18 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "SB 46",
+      "legislative_session": "892",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HB 192",
+      "legislative_session": "892",
+      "relation_type": "related"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced",

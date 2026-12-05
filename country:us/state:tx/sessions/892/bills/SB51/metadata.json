@@ -57,7 +57,18 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HB 295",
+      "legislative_session": "892",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HB 296",
+      "legislative_session": "892",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced",

@@ -116,7 +116,33 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "SB 51",
+      "legislative_session": "892",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "SB 54",
+      "legislative_session": "892",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HB 29",
+      "legislative_session": "892",
+      "relation_type": "related"
+    },
+    {
+      "identifier": "HB 295",
+      "legislative_session": "892",
+      "relation_type": "related"
+    },
+    {
+      "identifier": "HB 305",
+      "legislative_session": "892",
+      "relation_type": "related"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced",

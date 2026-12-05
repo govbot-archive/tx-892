@@ -654,7 +654,23 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "SB 13",
+      "legislative_session": "892",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HB 115",
+      "legislative_session": "892",
+      "relation_type": "related"
+    },
+    {
+      "identifier": "HB 167",
+      "legislative_session": "892",
+      "relation_type": "related"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced",

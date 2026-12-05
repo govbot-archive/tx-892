@@ -84,7 +84,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HB 195",
+      "legislative_session": "892",
+      "relation_type": "related"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced",
